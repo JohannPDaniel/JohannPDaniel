@@ -123,10 +123,10 @@
     width="49%"
   />
   <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=JohannPDaniel&layout=compact&langs_count=5&card_width=400&theme=radical"
-    alt="Linguagens mais usadas"
-    width="49%"
-  />
+  src="https://github-stats-extended.vercel.app/api/top-langs/?username=JohannPDaniel&layout=compact&langs_count=5&card_width=335&theme=radical&cache_seconds=1800&size_weight=0.5&count_weight=0.5&v=2"
+  alt="Linguagens mais usadas"
+  width="49%"
+/>
 </div>
 
 ## 🐍 Atividade no GitHub
